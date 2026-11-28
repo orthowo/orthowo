@@ -30,8 +30,8 @@ approach me still, im sweet as pie!ㅤ🧁<br>
 <details>
 <summary>mi cutest oomfs!</summary>
 
-<strong>tori</strong>ㅤloweㅤbelphㅤkoriㅤzane<br>
-tylerㅤjonㅤ+ㅤgreennamesㅤ&ㅤc+h<br>
+<strong>tori</strong>ㅤloweㅤkoriㅤbelph<br>
+ㅤalsoㅤgreennamesㅤ&ㅤc+h' ers<br>
 -ㅤno links cus they miinee, no stealing!
 
 </details>
