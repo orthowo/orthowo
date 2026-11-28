@@ -43,5 +43,5 @@ tylerㅤjonㅤ+ㅤgreennamesㅤ&ㅤc+h<br>
 </table>
 </div>
 <p align="center">
-flucutuating activity,ㅤapolocheeeesee!<br>
+fluctuating activity,ㅤapolocheeeesee!<br>
 some of my links are outdated, ignore that!ㅤim a lazy princess..</p>
