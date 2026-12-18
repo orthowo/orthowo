@@ -8,7 +8,7 @@ when im good, im very good.　but, when im bad, im better<br>
   <tr>
     <p align="center"><td> <a href="https://rentry.co/orthoshroud" target="_blank">rentry 1</a>　<a href="https://rentry.co/cultist" target="_blank">2</a>　sign my:　<a href="https://orthoshroud.atabook.org/" target="_blank">新book</a>　&　　<a href="https://colormytree.me/2026/01HHGMMN0H9F7ZXEPM9DAR00CF" target="_blank">tree</a> <div align="center"> <br> 
     pls dont copy this or my links, <br>
-     its weird and ive been noticing<br>
+     its weird and i always notice <br>
      <br>
      haiii im <strong>ortho</strong>!　 unicornaㅤ❤︎ㅤ17</th><br>
     it/(s)he.ㅤapagenderㅤboygirl, girlboy <br>
