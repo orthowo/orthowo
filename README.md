@@ -1,50 +1,47 @@
 <p align="center">
-when im good, im very good.　but, when im bad, im better<br> 
-　ㅤ   ‎ . 　·　ㅤ⧓ㅤ　ㅤim <strong>yours forever</strong>, im <strong>yours forever</strong>.</p>
 
  <div align="center">
 <div class="center-table">
-<table>
-  <tr>
-    <p align="center"><td> <a href="https://rentry.co/orthoshroud" target="_blank">rentry 1</a>　<a href="https://rentry.co/cultist" target="_blank">2</a>　sign my:　<a href="https://orthoshroud.atabook.org/" target="_blank">新book</a>　&　　<a href="https://colormytree.me/2026/01HHGMMN0H9F7ZXEPM9DAR00CF" target="_blank">tree</a> <div align="center"> <br> 
-    pls dont copy this or my links, <br>
-     its weird and i always notice <br>
-     <br>
-     haiii im <strong>ortho</strong>!　 unicornaㅤ❤︎ㅤ17</th><br>
-    it/(s)he.ㅤapagenderㅤboygirl, girlboy <br>
-      natural born loserㅤ⑅ㅤsapphillean <br> 
-      　 <br> 
-      psychosis, paranoid little thing, bpd<br>
-      ndivergent: 🦄 ㅤautismㅤ&ㅤcptsd<br>
-      ‎socially isolating but affectionateㅤ♡ <br>
-      migraines, be paitent plsㅤ&ㅤthanks!<br>
-      　 <br>
-      <details>
-<summary>more,ㅤmini extendedㅤ..</summary>
-
-speaking from the soulㅤ..i may seem<br>
-erratic/disorganized, just a symptom<br>
-of my scatterbrain!ㅤim trying!<br>
-still awkward, i fail in group settings<br>
-dont expect much unless youre mi favs..<br>
-approach me still, im sweet as pie!ㅤ🧁<br>
-
-</details>
-<details>
-<summary>mi cutest oomfs!</summary>
-
-<strong>tori</strong>ㅤloweㅤkoriㅤbelph<br>
-ㅤalsoㅤgreennamesㅤ&ㅤc+h' ers<br>
--ㅤno links cus they miinee, no stealing!
-
-</details>
-<a href="https://github.com/title-town">@title-town</a>'s #1ㅤ&ㅤonly Ortho Shroud!
-  <th><img src="https://i.postimg.cc/m2qnbRMQ/uniiicorn1.png" width="270"</th>
-   
-
   </td>
 </table>
+ <table>
+    <td>
+     ㅤ<p align="center"> <a href="https://rentry.co/orthoshroud" target="_blank">rentry 1</a>　<a href="https://rentry.co/cultist" target="_blank">2</a>　leave a msg!　<a href="https://orthoshroud.atabook.org/" target="_blank">新book</a>　&　<a href="https://colormytree.me/2026/01HHGMMN0H9F7ZXEPM9DAR00CF" target="_blank">tree</a>.　<a href="https://github.com/title-town">@title-town</a>'s #1ㅤ&ㅤonly Ortho Shroud!</a> <div align="center">
+     </td>
+     
+   
+</table>
+<table>
+   <th><img src="https://i.postimg.cc/2SqNGNsk/956b37df1c33e65f4183af132431b952.jpg" width="350" >
+   <td>
+     <br> 
+   hii im <strong>ortho</strong>!ㅤ🧁ㅤ17yo,ㅤwasian<br> 
+   it/<i>s</i>heㅤgirlboy boygirlㅤ⑅ㅤsapphiliean<br> 
+   hyperfemㅤpresentingㅤprincess!ㅤ♡<br>
+   autisticㅤ&ㅤcptsdㅤpsychosisㅤbpd<br> 
+   <i>paranoid social recluse</i>,ㅤim awkward<br> 
+   migraines..ㅤ(˃ᆺ˂)ㅤtreat mi gently! ! <br>
+   <br>  
+   ￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣<br> 
+   <strong> whenㅤImㅤdownㅤonㅤmyㅤknees</strong>, <br>  </td>
+</table>
+<img src="https://i.postimg.cc/t4cFxFjh/candl-cropped-(1)-cropped.png" width="220" >
+<img src="https://i.postimg.cc/cLj0GLRC/cup-cropped.png" width="220" >
+<img src="https://i.postimg.cc/Qx3DjzKx/makeupaes-cropped.pngg" width="220">
+<table>
+  <td> .‎ ‎ ㅤ. ۫　  . 　·　ㅤ<strong>youreㅤhowㅤIㅤpray</strong>.<br> 
+    ￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣<br> 
+   i tend to keep to myself,ㅤeven if we are<br> 
+   friends,ㅤdont expect me to text unl close.<br> 
+   i have little filter,ㅤmy speech/text may <br> 
+   be erratic,ㅤdisorangized,ㅤor blunt/rude.<br> 
+   sorry!ㅤmy heads in the clouds..ㅤim skittish<br> 
+   and tend to jump to conclusions.ㅤ still, <br> 
+   be my friend!ㅤ🥞ㅤim sweet as pie!<br> 
+ <th><img src="https://i.postimg.cc/pTvNPhy6/4124c7641e25fbfe84eb61fac66d87a0.jpg" width="320" ></td>
+    </table>
+
 </div>
 <p align="center">
-fluctuating activity,ㅤapolocheeeesee!<br>
-some of my links are outdated, ignore that!ㅤim a lazy princess..</p>
+fluctuating activity,ㅤsome links may be outdated<br>
+</p>
