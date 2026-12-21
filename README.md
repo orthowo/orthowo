@@ -1,16 +1,6 @@
-<p align="center">
-
+<p align="center"> <a href="https://rentry.co/orthoshroud" target="_blank">rentry 1</a>　<a href="https://rentry.co/cultist" target="_blank">2</a>　leave a msg!　<a href="https://orthoshroud.atabook.org/" target="_blank">新book</a>　&　<a href="https://colormytree.me/2026/01HHGMMN0H9F7ZXEPM9DAR00CF" target="_blank">tree</a> <a href="https://github.com/title-town">@title-town</a>'s #1ㅤ&ㅤonly Ortho Shroud!<div align="center">　
  <div align="center">
 <div class="center-table">
-  </td>
-</table>
- <table>
-    <td>
-     ㅤ<p align="center"> <a href="https://rentry.co/orthoshroud" target="_blank">rentry 1</a>　<a href="https://rentry.co/cultist" target="_blank">2</a>　leave a msg!　<a href="https://orthoshroud.atabook.org/" target="_blank">新book</a>　&　<a href="https://colormytree.me/2026/01HHGMMN0H9F7ZXEPM9DAR00CF" target="_blank">tree</a>.　<a href="https://github.com/title-town">@title-town</a>'s #1ㅤ&ㅤonly Ortho Shroud!</a> <div align="center">
-     </td>
-     
-   
-</table>
 <table>
    <th><img src="https://i.postimg.cc/2SqNGNsk/956b37df1c33e65f4183af132431b952.jpg" width="350" >
    <td>
