@@ -17,7 +17,7 @@
 </table>
 <img src="https://i.postimg.cc/t4cFxFjh/candl-cropped-(1)-cropped.png" width="210" >
 <img src="https://i.postimg.cc/cLj0GLRC/cup-cropped.png" width="210" >
-<img src="https://i.postimg.cc/Qx3DjzKx/makeupaes-cropped.pngg" width="210">
+<img src="https://i.postimg.cc/Qx3DjzKx/makeupaes-cropped.png" width="210">
 <table>
   <td> .‎ ‎ ㅤ. ۫　  . 　·　ㅤ<strong>youreㅤhowㅤIㅤpray</strong>.<br> 
     ￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣<br> 
