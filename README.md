@@ -15,9 +15,9 @@
    ￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣<br> 
    <strong> whenㅤImㅤdownㅤonㅤmyㅤknees</strong>, <br>  </td>
 </table>
-<img src="https://i.postimg.cc/t4cFxFjh/candl-cropped-(1)-cropped.png" width="210" >
-<img src="https://i.postimg.cc/cLj0GLRC/cup-cropped.png" width="210" >
-<img src="https://i.postimg.cc/Qx3DjzKx/makeupaes-cropped.png" width="210">
+<img src="https://file.garden/ZlE3icqgDit1-3zY/candl_cropped%20(1)_cropped.jpg" width="210" >
+<img src="https://file.garden/ZlE3icqgDit1-3zY/cup_cropped.jpg" width="210" >
+<img src="https://file.garden/ZlE3icqgDit1-3zY/makeupaes_cropped.jpg" width="210">
 <table>
   <td> .‎ ‎ ㅤ. ۫　  . 　·　ㅤ<strong>youreㅤhowㅤIㅤpray</strong>.<br> 
     ￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣<br> 
